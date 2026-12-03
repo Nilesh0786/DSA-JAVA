@@ -1,37 +1,65 @@
-# Java Learning Journey 🚀
+# ☕ Java Learning Journey 🚀
 
 Welcome to my Java programming repository!
 
-I started learning Java 13 days ago. This repository contains my daily coding practice, programs, and concepts that I have learned so far.
+I'm a Computer Science Engineering student currently learning Java and improving my programming and problem-solving skills.
+
+This repository documents my daily Java learning journey, coding practice, and progress.
+
+## 📅 Learning Progress
+
+**Day 01 – Day 20 Completed! 🎯**
+
+I have completed 20 days of consistent Java learning and practice.
 
 ## 📚 Topics Covered So Far
 
-- Java Basics
+- Java Fundamentals
+- Variables and Data Types
+- Conditional Statements
+- Loops
+- Patterns
+- Methods and Functions
 - Arrays
 - 2D Arrays
 - Strings
+- Basic Mathematical Problems
 
-## 💻 Technology Used
+## 🛠️ Tools & Technologies
 
 - Java
 - IntelliJ IDEA
-- Git & GitHub
+- Git
+- GitHub
 
-## 🎯 My Goal
+## 🎯 Current Goals
 
-- Build strong Java programming fundamentals.
-- Improve logical thinking and problem-solving skills.
-- Learn Data Structures and Algorithms (DSA).
-- Prepare for technical interviews and placements.
+- Strengthen Java fundamentals
+- Improve logical thinking
+- Practice more coding problems
+- Start learning Data Structures and Algorithms
+- Prepare for technical interviews and placements
 
-## 📈 Learning Progress
+## 📂 Repository Structure
 
-**Day 13:** Currently learning Java and practicing programming problems.
+```text
+DSA-JAVA/
+├── src/
+│   ├── Day01/
+│   ├── Day02/
+│   ├── Day03/
+│   ├── ...
+│   └── Day20/
+└── README.md
+```
 
-I will keep updating this repository as I learn new concepts and solve more problems.
+## 📈 Progress
+
+I regularly upload my daily coding practice to GitHub to track my improvement and maintain consistency.
 
 ## 👨‍💻 About Me
 
-I am a Computer Science Engineering student interested in Java, DSA, Web Development, and Software Engineering.
+I'm a B.Tech Computer Science Engineering student at SISTec, Bhopal, interested in Java, Data Structures & Algorithms, Web Development, and Software Engineering.
 
-**This is just the beginning of my coding journey!** 🚀
+**20 days completed. Many more to go! 🚀**
+
