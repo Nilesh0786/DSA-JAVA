@@ -1,7 +1,8 @@
-public class Day6datatype { public static void main(String[] args)
+package Day6;
+public class DataType { public static void main(String[] args)
 {byte num1= -128;
     System.out.println(num1);
- short num2 =32767;
+    short num2 =32767;
     System.out.println(num2);
     int num3=50000;
     System.out.println(num3);
