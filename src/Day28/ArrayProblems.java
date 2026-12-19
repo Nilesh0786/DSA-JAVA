@@ -123,6 +123,34 @@ static void printAlternate(int [] arr){
     return  ans;
     }
 
+
+    static void shiftByKPosition(int[] arr, int k) {
+        int n = arr.length;
+        k = k % n;
+
+        int[] pos = new int[k];
+
+        // Store last k elements
+        for (int i = 0; i < k; i++) {
+            pos[i] = arr[n - k + i];
+        }
+
+        // Shift remaining elements right
+        for (int j = n - 1; j >= k; j--) {
+            arr[j] = arr[j - k];
+        }
+
+        // Put stored elements at the beginning
+        for (int i = 0; i < k; i++) {
+            arr[i] = pos[i];
+        }
+
+        for (int t : arr) {
+            System.out.println(t);
+        }
+    }
+
+
     static void main(){
         int arr[]= {1,2,3,4,5,6};
 //        ReverseArray(arr);
