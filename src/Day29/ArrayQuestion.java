@@ -46,7 +46,7 @@ public class ArrayQuestion {
 
 
         for(int k: arr){
-            System.out.println(k);
+            System.out.print(" "+k+" ");
         }
     }
 
@@ -70,12 +70,49 @@ public class ArrayQuestion {
         }
         return xorSum;
     }
+    static void DutchNationalFlag(int []arr){
+
+            int n = arr.length;
+            int count0=0;
+            int count2 =0;
+            int count1 = 0;
+            for(int i= 0; i<n;i++)
+            {
+                if(arr[i]==0){
+                    count0++;
+                }
+                else if( arr[i] == 2)
+                {
+                    count2++;
+                }
+                else{
+                    count1++;
+                }
+            }
+            for(int j=0;j<count0;j++){
+                arr[j]=0;
+            }
+            for(int j=count0;j<count1+count0;j++){
+                arr[j]=1;
+            }
+            for(int j=count1+count0;j<count2+count1+count0;j++){
+                arr[j]=2;
+            }
+
+            for(int k: arr){
+                System.out.print(" "+k+" ");
+            }
+        }
+
     static void main(String[] args) {
         int []arr ={0,0,1,0,1,0,1};
         sortArrayof0and1(arr);
         int []brr ={10,1,9,14,4,11,5,13,12,6,7,8,3,2 };
-        System.out.println( MissingNumber(brr));
-        System.out.println(findUniqueElement(arr));
+        System.out.println( "\nMissing no:"+MissingNumber(brr));
+        System.out.println("Unique No: "+findUniqueElement(arr));
+        int []crr ={0,0,1,0,1,0,1,2,1,2,1};
+        System.out.println("Dutch National Flag");
+        DutchNationalFlag(crr);
         }
     }
 
